@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Om Candle</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#1B2333;background:#F6F4EF}a{color:#2A6FDB}button{font-size:16px;padding:10px 18px;border:0;border-radius:8px;background:#2A6FDB;color:#fff;cursor:pointer}textarea{width:100%;height:110px;font-size:13px}</style></head><body>
+<h1>Om Candle</h1>
+<p>Indonesian trading &amp; investing education by <strong>@omcandle.id</strong> on Instagram and TikTok.</p>
+<p><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>
+<div id="login" hidden>
+  <h2>Login TikTok berhasil</h2>
+  <p>Salin alamat di bawah ini, lalu tempel di kolom <strong>alamat</strong> saat menjalankan workflow <code>tiktok-login</code> (dalam 5 menit).</p>
+  <textarea id="url" readonly></textarea>
+  <p><button onclick="navigator.clipboard.writeText(document.getElementById('url').value);this.textContent='Tersalin ✓'">Salin alamat</button></p>
+</div>
+<script>
+if (new URLSearchParams(location.search).has('code')) {
+  document.getElementById('login').hidden = false;
+  document.getElementById('url').value = location.href;
+}
+</script>
+</body></html>
